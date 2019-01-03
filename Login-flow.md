@@ -1,9 +1,10 @@
 Client(startlogin)
-    hash pw input
-    make req to server
+1. hash pw input 
+2. make req to server
+
 Server(receivereq)
-    compare received hashed pw against salted hash in db
-    if valid
-        continue
-    else 
-        response error 401
+1. compare received hashed pw against salted hash in db
+2. if valid
+    1.    continue
+4. else 
+    1.    response error 401
